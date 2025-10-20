@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --animation-slideUp: slideUp 0.8s ease-out forwards;
+
+  @keyframes slideUp {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
